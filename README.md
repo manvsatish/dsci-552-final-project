@@ -77,13 +77,6 @@ Training images: 16,034
 Test images: 3,400
 ```
 
-## Google Colab
-To run the notebook in Google Colab, upload the compressed dataset archive to:
-
-`MyDrive/dsci552-final-project/dsci552_final_data.zip`
-
-The archive should contain `data/seg_train/` and `data/seg_test/`. The notebook mounts Google Drive and extracts the data into temporary Colab storage automatically.
-
 ## AI Use Disclosure
 The AI-use disclosure is included in:
 
